@@ -24,7 +24,7 @@ A. Not at all. This is a very lightweight Excel add-in that just receives stream
 
 **Q. Are you sure it's not the same as RiskCOM? RiskCOM used to crash my Excel!**
 
-A. Yes, I promise it's not RiskCOM. Please feel free to look at the source code! [https://github.com/RXDSolutions/FusionLink](https://github.com/RXDSolutions/FusionLink)
+A. Yes, I promise it's not RiskCOM. 
 
 ---
 
