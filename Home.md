@@ -33,6 +33,7 @@
 * [[Get Positions]]
 * [[Get Price History]]
 * [[Get Curve Points]]
+* [[Get Transactions]]
 
 ### Connection Management
 
