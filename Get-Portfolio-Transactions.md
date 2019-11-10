@@ -1,16 +1,17 @@
 # Description
 
-Returns the transactions of a position as a table for the given date range. (Similar to BBG BDH function)
+Returns the transactions of a portfolio as a table for the given date range. (Similar to BBG BDH function)
 
 # Syntax
 
-GETTRANSACTIONS(position_id, start_date, end_date)
+GETPORTFOLIOTRANSACTIONS(position_id, start_date, end_date)
 
-The GETTRANSACTIONS function has the following arguments
+The GETPORTFOLIOTRANSACTIONS function has the following arguments
 
-* **position_id** Required. The Position Id reference of the instrument.
+* **portfolio_id** Required. The Portfolio Id.
 * **start_date** Optional. Start date of the price range.
 * **end_date** Optional. End date of the price range.
+* **extra_fields** Optional. Additional fields to display for each transaction.
 
 # Returns
 
