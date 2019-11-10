@@ -11,11 +11,13 @@ The GETPORTFOLIOTRANSACTIONS function has the following arguments
 * **portfolio_id** Required. The Portfolio Id.
 * **start_date** Optional. Start date of the price range.
 * **end_date** Optional. End date of the price range.
-* **extra_fields** Optional. Additional fields to display for each transaction.
+* **extra_fields** Optional. A list of additional fields to display for each transaction.
 
 # Returns
 
-A table array with the transaction details
+A table array with the transaction details. The following fields are returned by default
+
+Position | TransactionCode | InstrumentCode | Instrument | TransactionDate | TransactionTime | Operator | TransactionType | Entity | Depositary | Broker | Counterparty | BrokerFees | CounterpartyFees | MarketFees | Quantity | Spot | AskQuotationType | GrossAmount | NetAmount | Comment | BackOfficeInfos | BackOfficeType |
 
 # Example
 
