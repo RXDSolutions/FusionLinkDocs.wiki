@@ -19,7 +19,7 @@ A table array with the transaction details. The following fields are returned by
 
 Position | TransactionCode | InstrumentCode | Instrument | TransactionDate | TransactionTime | Operator | TransactionType | Entity | Depositary | Broker | Counterparty | BrokerFees | CounterpartyFees | MarketFees | Quantity | Spot | AskQuotationType | GrossAmount | NetAmount | Comment | BackOfficeInfos | BackOfficeType |
 
-# Example
+# Examples
 
 | Formula  | Result |
 | ------------- | ------------- |
