@@ -11,7 +11,7 @@ The GETPORTFOLIOTRANSACTIONS function has the following arguments
 * **portfolio_id** Required. The Portfolio Id.
 * **start_date** Optional. Start date of the price range.
 * **end_date** Optional. End date of the price range.
-* **extra_fields** Optional. A list of additional fields to display for each transaction.
+* **extra_fields** Optional. A list of additional fields to display for each transaction. The below for the full list of available fields.
 
 # Returns
 
