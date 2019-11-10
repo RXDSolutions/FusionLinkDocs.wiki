@@ -6,7 +6,7 @@ Returns the transactions of a portfolio as a table for the given date range.
 
 # Syntax
 
-GETPORTFOLIOTRANSACTIONS(position_id, start_date, end_date)
+GETPORTFOLIOTRANSACTIONS(position_id, start_date, end_date, extra_fields)
 
 The GETPORTFOLIOTRANSACTIONS function has the following arguments
 
