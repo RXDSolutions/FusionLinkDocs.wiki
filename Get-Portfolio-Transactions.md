@@ -27,8 +27,8 @@ A table array with the transaction details. The following fields are returned by
 
 | Formula  | Result |
 | ------------- | ------------- |
-| =GETTRANSACTIONS(12345)  | An array of transactions |
-| =GETTRANSACTIONS(12345, "01-JAN-2019", "31-MAY-2019")  | An array of transactions with the given start and end dates |
+| =GETPORTFOLIOTRANSACTIONS(12345)  | An array of transactions |
+| =GETPORTFOLIOTRANSACTIONS(12345, "01-JAN-2019", "31-MAY-2019")  | An array of transactions with the given start and end dates |
 
 # Extra Fields
 
