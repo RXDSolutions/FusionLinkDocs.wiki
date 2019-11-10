@@ -27,3 +27,93 @@ A table array with the transaction details. The following fields are returned by
 | ------------- | ------------- |
 | =GETTRANSACTIONS(12345)  | An array of transactions |
 | =GETTRANSACTIONS(12345, "01-JAN-2019", "31-MAY-2019")  | An array of transactions with the given start and end dates |
+
+# Extra Fields
+
+The extra fields parameter can take any of the following fields
+
+* AccountancyDate
+* AccountingBook
+* AccruedAmount
+* AccruedAmount2
+* AccruedCoupon
+* AccruedCouponDate
+* Adjustment
+* AskQuotationType
+* BackOfficeInfos
+* BackOfficeRef
+* BackOfficeType
+* BasketInstrumentRef
+* BasketInternalCode
+* BasketQuantity
+* BenchmarkCode
+* BlockTrade
+* Broker
+* BrokerFees
+* CashDepositary
+* ClearingExceptionParty
+* ClearingHouse
+* ClearingMember
+* Comment
+* Commission
+* CommissionDate
+* ComponentCode
+* CompressionResult
+* Counterparty
+* Counterparty2
+* CounterpartyFees
+* CreationKind
+* CrossedReference
+* DecisionMaker
+* DeliveryDate
+* DeliveryType
+* Depositary
+* DepositaryOfCounterparty
+* Entity
+* ExecutionVenue
+* FolioCode
+* ForceLoad
+* ForexCertaintyType
+* ForexSpot
+* ForwardFixingDate
+* GrossAmount
+* InitialMargin
+* Instrument
+* InstrumentCode
+* InvestmentStrategyId
+* LostroCashId
+* LostroPhysicalId
+* MarketFees
+* MirroringEnabler
+* MirroringReference
+* MirrorRule
+* NetAmount
+* NostroCashId
+* NostroPhysicalId
+* Notional
+* Operator
+* OrderId
+* OrderReference
+* OtherTradeRepository
+* PariPassuDate
+* PaymentCurrencyType
+* PaymentMethod
+* PoolFactor
+* Position
+* PositionType
+* PsetId
+* Quantity
+* Reference
+* ReportingCtpy
+* SettlementCurrency
+* SettlementDate
+* SettlementMethod
+* SophisOrderId
+* Spot
+* TradeRepository
+* TradeYtm
+* TransactionCode
+* TransactionDate
+* TransactionTime
+* TransactionType
+* TypeSpotCurrency
