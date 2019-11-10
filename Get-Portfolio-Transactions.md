@@ -1,6 +1,8 @@
 # Description
 
-Returns the transactions of a portfolio as a table for the given date range. (Similar to BBG BDH function)
+Returns the transactions of a portfolio as a table for the given date range. 
+
+(Similar to BBG BDH function)
 
 # Syntax
 
