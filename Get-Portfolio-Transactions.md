@@ -17,7 +17,8 @@ The GETPORTFOLIOTRANSACTIONS function has the following arguments
 
 A table array with the transaction details. The following fields are returned by default
 
-Position | TransactionCode | InstrumentCode | Instrument | TransactionDate | TransactionTime | Operator | TransactionType | Entity | Depositary | Broker | Counterparty | BrokerFees | CounterpartyFees | MarketFees | Quantity | Spot | AskQuotationType | GrossAmount | NetAmount | Comment | BackOfficeInfos | BackOfficeType |
+| Position | TransactionCode | InstrumentCode | Instrument | TransactionDate | TransactionTime | Operator | TransactionType | Entity | Depositary | Broker | Counterparty | BrokerFees | CounterpartyFees | MarketFees | Quantity | Spot | AskQuotationType | GrossAmount | NetAmount | Comment | BackOfficeInfos | BackOfficeType |
+
 
 # Examples
 
