@@ -6,7 +6,7 @@ Uses the calendars in FusionInvest to calculate the date offset by the number of
 
 ADDBUSINESSDAYS(date, number_of_days, calendar, calendar_type)
 
-The ADDBUSINESSDAYSfunction has the following arguments
+The ADDBUSINESSDAYS function has the following arguments
 
 * **date** Required. The Id of the portfolio.
 * **number_of_days** Required. The number of business days to add to the date. Can be positive or negative.
