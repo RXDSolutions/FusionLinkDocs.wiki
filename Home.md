@@ -35,6 +35,7 @@
 * [[Get Curve Points]]
 * [[Get Portfolio Transactions]]
 * [[Get Position Transactions]]
+* [[Add Business Days]]
 
 ### Connection Management
 
