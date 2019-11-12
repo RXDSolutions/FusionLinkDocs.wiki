@@ -8,14 +8,16 @@ ADDBUSINESSDAYS(date, number_of_days, calendar, calendar_type)
 
 The ADDBUSINESSDAYS function has the following arguments
 
-* **date** Required. The Id of the portfolio.
+* **date** Required. The date to add days to.
 * **number_of_days** Required. The number of business days to add to the date. Can be positive or negative.
-* **calendar** Required. The name of the calendar to use. For currencies this will be the ISO code. For places and markets this is the short code in FusionInvest.
+* **currency** Required. The currency to use. This is the ISO code. 
 * **calendar_type** Optional. The type of the calendar. Can be "Currency", "Place" or "Market"
+* **name** Optional. If the calendar_type is "Market" or "Place", this field is required. It is the name of the place or market to use.
 
 # Example
 
 | Formula  | Result |
 | ------------- | ------------- |
 | =ADDBUSINESSDAYS("23-FEB-2019", 30, "GBP")  | The calculated date |
-| =ADDBUSINESSDAYS("23-FEB-2019", 30, "GBP", "Currency")  | The calculated date |
+| =ADDBUSINESSDAYS("23-FEB-2019", 30, "GBP", "Place", "Fixed Income")  | The calculated date |
+| =ADDBUSINESSDAYS("23-FEB-2019", 30, "GBP", "Market", "BOND")  | The calculated date |
