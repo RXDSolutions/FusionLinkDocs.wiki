@@ -10,7 +10,7 @@ The ADDBUSINESSDAYS function has the following arguments
 
 * **date** Required. The date to add days to.
 * **number_of_days** Required. The number of business days to add to the date. Can be positive or negative.
-* **currency** Required. The currency to use. This is the ISO code. 
+* **currency** Required. The ISO code of the currency to use. 
 * **calendar_type** Optional. The type of the calendar. Can be "Currency", "Place" or "Market"
 * **name** Optional. If the calendar_type is "Market" or "Place", this field is required. It is the name of the place or market to use.
 
