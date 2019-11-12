@@ -4,7 +4,7 @@ Uses the calendars in FusionInvest to calculate the date offset by the number of
 
 # Syntax
 
-ADDBUSINESSDAYS(date, number_of_days, calendar, calendar_type)
+ADDBUSINESSDAYS(date, number_of_days, calendar, calendar_type, name)
 
 The ADDBUSINESSDAYS function has the following arguments
 
