@@ -1,6 +1,6 @@
 # Description
 
-Returns a table array of position ids (MVTIDENT) under the given portfolio (includes positions in all sub portfolios). By default only includes open positions.
+Uses the calendars in FusionInvest to calculate the date offset by the number of days passed in.
 
 # Syntax
 
