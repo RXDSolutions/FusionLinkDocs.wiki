@@ -1,16 +1,16 @@
 # Description
 
-Returns the value of a portfolio property. Portfolio properties are information about a portfolio that is not available as a column.  
+Returns the value of an instrument property.  
 
 This is an real-time function so will update automatically.
 
 # Syntax
 
-GETPORTFOLIOPROPERTY(portfolio_id, property)
+GETINSTRUMENTPROPERTY(portfolio_id, property)
 
-The GETPORTFOLIOPROPERTY function has the following arguments
+The GETINSTRUMENTPROPERTY function has the following arguments
 
-* **portfolio_id** Required. The Id (IDENT) of the portfolio.
+* **instrument_id** Required. The Id (SICOVAM) of the instrument.
 * **property** Required. The name of the property. (Case insensitive). The following are available:
   - Name
   - FullPath
@@ -20,6 +20,6 @@ The GETPORTFOLIOPROPERTY function has the following arguments
 
 | Formula  | Result |
 | ------------- | ------------- |
-| =GETPORTFOLIOVALUE(12345, "FullPath")  | ROOT:Funds:Equity:LongShort:Europe |
-| =GETPORTFOLIOVALUE(12345, "ParentId")  | 24551 |
-| =GETPORTFOLIOVALUE(12345, "Name")  | Europe |
+| =GETINSTRUMENTPROPERTY (67123423, "Reference")  | UST1234456 |
+| =GETINSTRUMENTPROPERTY (67123123, "Name")  | Bond #1 |
+| =GETINSTRUMENTPROPERTY (67123123, "Expiry")  | 31/12/2019 |
