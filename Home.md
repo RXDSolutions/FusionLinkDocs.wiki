@@ -27,6 +27,7 @@
 * [[Get System Value]]
 * [[Get Portfolio Date]]
 * [[Get Portfolio Property]]
+* [[Get Instrument Property]]
 
 ### On-demand
 
