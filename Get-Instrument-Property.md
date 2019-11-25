@@ -23,3 +23,28 @@ The GETINSTRUMENTPROPERTY function has the following arguments
 | =GETINSTRUMENTPROPERTY (67123423, "Reference")  | UST1234456 |
 | =GETINSTRUMENTPROPERTY (67123123, "Name")  | Bond #1 |
 | =GETINSTRUMENTPROPERTY (67123123, "Expiry")  | 31/12/2019 |
+
+# Instrument Type Specific Fields
+
+* [[Equities]]
+* Caps and Floors
+* [[Commissions]]
+* Options
+* Forex Spot / Forwards / NDFs
+* [[Futures]]
+* CFDs
+* Issuers / Reference Entities
+* Indexes
+* Bond Baskets
+* Listed Options
+* Bonds
+* Loans and Repos
+* Commodities
+* Interest Rates
+* Swaps
+* Debt Instruments
+* Commodity Baskets
+* Swapped Options
+* Funds
+
+
