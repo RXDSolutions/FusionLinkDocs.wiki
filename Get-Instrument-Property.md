@@ -30,25 +30,23 @@ Plus instrument type specific fields listed below
 
 # Instrument Type Specific Fields
 
-* [[Equities]]
-* Caps and Floors
-* [[Commissions]]
-* Options
-* Forex Spot / Forwards / NDFs
-* [[Futures]]
-* CFDs
-* Issuers / Reference Entities
-* Indexes
-* Bond Baskets
-* Listed Options
 * [[Bonds]]
-* Loans and Repos
+* Bond Baskets
+* Caps and Floors
+* CFDs
+* [[Commissions]]
 * Commodities
-* Interest Rates
-* Swaps
-* Debt Instruments
 * Commodity Baskets
-* Swapped Options
+* Debt Instruments
+* [[Equities]]
+* Forex Spot / Forwards / NDFs
 * Funds
-
-
+* [[Futures]]
+* Interest Rates
+* Indexes
+* Issuers / Reference Entities
+* Loans and Repos
+* Options
+* Options (Listed)
+* Swapped Options
+* Swaps
