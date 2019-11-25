@@ -16,6 +16,7 @@ The GETINSTRUMENTPROPERTY function has the following arguments
   - Reference
   - Name
   - Comment
+  - Allotment
 
 Plus instrument type specific fields listed below
 
