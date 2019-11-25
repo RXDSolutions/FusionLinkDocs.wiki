@@ -12,9 +12,12 @@ The GETINSTRUMENTPROPERTY function has the following arguments
 
 * **instrument_id** Required. The Id (SICOVAM) of the instrument.
 * **property** Required. The name of the property. (Case insensitive). The following are available:
+  - Code
+  - Reference
   - Name
-  - FullPath
-  - ParentId
+  - Comment
+
+Plus instrument type specific fields listed below
 
 # Example
 
