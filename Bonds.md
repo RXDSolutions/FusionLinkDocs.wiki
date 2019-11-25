@@ -1,5 +1,3 @@
-* Reference	
-* Name	
 * Currency	
 * Notional	
 * NotionalCurrency	
