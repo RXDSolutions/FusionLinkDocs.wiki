@@ -24,7 +24,3 @@ A table array with the following columns
 | ------------- | ------------- |
 | =GETCURRENCYPRICEHISTORY("GBP")  | An array of spot history |
 | =GETCURRENCYPRICEHISTORY(5045453, "01-JAN-2019", "31-MAY-2019")  | An array of spot history with the given start and end dates |
-
-# Demo
-
-[ ![](images/GetPriceHistoryDemo.gif) ](images/GetPriceHistoryDemo.gif)
