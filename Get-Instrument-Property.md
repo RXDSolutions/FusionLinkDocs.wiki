@@ -6,19 +6,18 @@ This is an real-time function so will update automatically.
 
 # Syntax
 
-GETINSTRUMENTPROPERTY(portfolio_id, property)
+GETINSTRUMENTPROPERTY(id, property)
 
 The GETINSTRUMENTPROPERTY function has the following arguments
 
-* **instrument_id** Required. The Id (SICOVAM) of the instrument.
+* **id** Required. The Id (Sicovam or Reference) of the instrument.
 * **property** Required. The name of the property. (Case insensitive). The following are available:
   - Code
   - Reference
   - Name
   - Comment
   - Allotment
-
-Plus instrument type specific fields listed below
+  - Plus instrument type specific fields listed below
 
 # Example
 
