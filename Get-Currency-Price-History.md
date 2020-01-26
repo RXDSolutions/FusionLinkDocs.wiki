@@ -6,7 +6,7 @@ Returns the spot history of a currency as a table for the given date range. (Sim
 
 GETCURRENCYPRICEHISTORY(currency, start_date, end_date)
 
-The GETCURRENCYPRICEHISTORYfunction has the following arguments
+The GETCURRENCYPRICEHISTORY function has the following arguments
 
 * **currency** Required. The Currency reference (Accepts either a Currency reference (ISO Code) or a Devise) of the currency.
 * **start_date** Optional. Start date of the price range.
