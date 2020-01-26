@@ -1,8 +1,7 @@
-* Beta	
-* SharesOutstanding	
-* IssuerCode	
-* TradingUnits	
-* Currency	
-* Market	
-* MarketCode	
+* Beta
+* SharesOutstanding
+* IssuerCode
+* TradingUnits
+* Currency
+* Market
 * AccountingReferenceDate
