@@ -8,7 +8,6 @@
 * MetaModel
 * DataDate
 * DatesAdjustment
-* BasisType
 * EndDate
 * DateRef
 * FixingOffset
@@ -27,3 +26,10 @@
 * UnderlyingCategory
 * UnderlyingCode
 * DependencyType
+* StartDate
+* Notional
+* Currency
+* Settlement
+* Basis
+* Frequency
+* Strike
