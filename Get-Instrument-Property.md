@@ -30,7 +30,7 @@ The GETINSTRUMENTPROPERTY function has the following arguments
 # Instrument Type Specific Fields
 
 * [[Bonds]]
-* Caps and Floors
+* [[Caps and Floors]]
 * CFDs
 * [[Commissions]]
 * Commodities
