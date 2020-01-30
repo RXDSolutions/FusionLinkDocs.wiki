@@ -31,15 +31,18 @@ The GETINSTRUMENTPROPERTY function has the following arguments
 
 * [[Bonds]]
 * [[Caps and Floors]]
-* CFDs
 * [[Commissions]]
+* [[Equities]]
+* [[Futures]]
+
+Coming soon
+
+* CFDs
 * Commodities
 * Commodity Baskets
 * Debt Instruments
-* [[Equities]]
 * Forex Spot / Forwards / NDFs
 * Funds
-* [[Futures]]
 * Interest Rates
 * Indexes
 * Issuers / Reference Entities
