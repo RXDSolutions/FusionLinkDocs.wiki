@@ -23,6 +23,7 @@
 ### Real-Time
 
 * [[Get Position Value]]
+* [[Get Flat Position Value]]
 * [[Get Portfolio Value]]
 * [[Get System Value]]
 * [[Get Portfolio Date]]
