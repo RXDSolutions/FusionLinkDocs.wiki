@@ -26,6 +26,6 @@ A table array instrument property.
 
 # Instrument Type Specific Fields
 
-* Equities *
+*** Equities ***
 
 REPOMARGINS
