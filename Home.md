@@ -32,11 +32,13 @@
 ### On-demand
 
 * [[Get Positions]]
+* [[Get Flat Positions]]
 * [[Get Price History]]
 * [[Get Currency Price History]]
 * [[Get Curve Points]]
 * [[Get Portfolio Transactions]]
 * [[Get Position Transactions]]
+* [[Get Instrument Set]]
 * [[Add Business Days]]
 
 ### Connection Management
