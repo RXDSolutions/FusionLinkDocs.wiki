@@ -28,4 +28,15 @@ A table array instrument property.
 
 **Equities**
 
-REPOMARGINS
+* RepoMargins
+* VolatilityCallAsk
+* VolatilityCallBid
+* VolatilityCallManagement
+* VolatilityCallMarket
+* VolatilityCallResult
+* VolatilityEndOfList
+* VolatilityPutAsk
+* VolatilityPutBid
+* VolatilityPutManagement
+* VolatilityPutMarket
+* VolatilityPutResult
