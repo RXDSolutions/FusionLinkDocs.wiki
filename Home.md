@@ -43,6 +43,7 @@
 * [[Get Instrument Set]]
 * [[Add Business Days]]
 * [[Get Report Sql Source Results]]
+* [[Get Currency Set]]
 
 ### Connection Management
 
