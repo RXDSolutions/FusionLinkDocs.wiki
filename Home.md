@@ -29,6 +29,7 @@
 * [[Get Portfolio Date]]
 * [[Get Portfolio Property]]
 * [[Get Instrument Property]]
+* [[Get Currency Property]]
 
 ### On-demand
 
