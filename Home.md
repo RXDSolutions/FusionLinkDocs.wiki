@@ -41,9 +41,12 @@
 * [[Get Portfolio Transactions]]
 * [[Get Position Transactions]]
 * [[Get Instrument Set]]
-* [[Add Business Days]]
 * [[Get Report Sql Source Results]]
 * [[Get Currency Set]]
+
+### Utilities
+
+* [[Add Business Days]]
 
 ### Connection Management
 
