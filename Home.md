@@ -41,6 +41,7 @@
 * [[Get Position Transactions]]
 * [[Get Instrument Set]]
 * [[Add Business Days]]
+* [[Get Report Sql Source Results]]
 
 ### Connection Management
 
