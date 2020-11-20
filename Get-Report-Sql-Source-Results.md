@@ -23,7 +23,7 @@ The GETRREPORTSQLSSOURCERESULTSfunction has the following arguments
 
 # Remarks
 
-- If the report cannot be found, the function will return a "Reportcannot be found" error message in the cell.
+- If the report cannot be found, the function will return a "Report cannot be found" error message in the cell.
 
 # Example
 
